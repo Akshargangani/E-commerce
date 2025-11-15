@@ -1,0 +1,119 @@
+.contact-page {
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.contact-hero {
+  padding: 50px 0 10px;
+  text-align: center;
+}
+
+.contact-hero h1 {
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 20px auto 60px;
+  padding: 0 20px;
+}
+
+.contact-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.contact-details .block {
+  margin-bottom: 30px;
+}
+
+.contact-details h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 10px;
+}
+
+.btn {
+  background: #111;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.subscribe {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.subscribe h2 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.subscribe p {
+  color: #777;
+}
+
+.subscribe-form {
+  display: inline-flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.subscribe-form input {
+  padding: 12px 14px;
+  width: 260px;
+  border: 1px solid #ddd;
+}
+
+.site-footer {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.site-footer h3 {
+  margin: 0 0 10px;
+}
+
+.site-footer h4 {
+  margin: 0 0 8px;
+}
+
+.site-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: #555;
+}
+
+.site-footer li {
+  margin: 6px 0;
+}
+
+.copyright {
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+  padding: 20px 0 40px;
+  border-top: 1px solid #eee;
+}
+
+@media (max-width: 768px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+  }
+  .site-footer {
+    grid-template-columns: 1fr;
+  }
+}
